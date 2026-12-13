@@ -6,7 +6,7 @@
 
 main:
   - title: "About"
-    url: /LJT-Homepage/
+    url: /
 
   - title: "Publications"
     url: /publications/
